@@ -36,3 +36,5 @@ choose **Extract All**.
 To run the extracted version, open a terminal in that folder and run:
 
     python __main__.py
+
+ai was use to make the engine to run it a simple one
