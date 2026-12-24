@@ -15,3 +15,24 @@ Type your question and press Enter. Type `q` to quit.
 
 It needs about 5 GB of free RAM.
 would like a 6 core cpu
+## How to extract it (optional)
+
+You do NOT need to extract the file to run it. Extract it only if you want
+to see or change the code.
+
+Jablsot-AI.pyz is a zip file. Inside it are 2 files:
+
+- `__main__.py` – the code (tokenizer, model and chat)
+- `model.pt` – the trained model
+
+**Windows:** rename `Jablsot-AI.pyz` to `Jablsot-AI.zip`, right-click it and
+choose **Extract All**.
+
+**Linux / Mac:**
+
+    mkdir jablsot && cd jablsot
+    unzip ../Jablsot-AI.pyz
+
+To run the extracted version, open a terminal in that folder and run:
+
+    python __main__.py
